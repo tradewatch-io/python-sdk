@@ -64,13 +64,13 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.stocks.get_quotes(
-            symbols="symbols",
+            symbols="AAPL,MSFT",
         )
         """
         _response = self._raw_client.get_quotes(symbols=symbols, precision=precision, request_options=request_options)
@@ -104,13 +104,13 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.stocks.get_quote(
-            symbol="symbol",
+            symbol="AAPL",
         )
         """
         _response = self._raw_client.get_quote(symbol=symbol, precision=precision, request_options=request_options)
@@ -156,7 +156,7 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -196,7 +196,7 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -222,7 +222,7 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -253,7 +253,7 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -286,7 +286,7 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -332,7 +332,7 @@ class StocksClient:
         --------
         import datetime
 
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -384,7 +384,7 @@ class StocksClient:
         --------
         import datetime
 
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -420,7 +420,7 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -467,16 +467,16 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.stocks.get_historical_ohlc(
-            symbol="symbol",
-            resolution="5",
-            start=1,
-            end=1,
+            symbol="AAPL",
+            resolution="86400",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ohlc(
@@ -523,15 +523,15 @@ class StocksClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.stocks.get_historical_ticks(
-            symbol="symbol",
-            start=1,
-            end=1,
+            symbol="AAPL",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ticks(
@@ -585,7 +585,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -594,7 +594,7 @@ class AsyncStocksClient:
 
         async def main() -> None:
             await client.stocks.get_quotes(
-                symbols="symbols",
+                symbols="AAPL,MSFT",
             )
 
 
@@ -635,7 +635,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -644,7 +644,7 @@ class AsyncStocksClient:
 
         async def main() -> None:
             await client.stocks.get_quote(
-                symbol="symbol",
+                symbol="AAPL",
             )
 
 
@@ -697,7 +697,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -745,7 +745,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -779,7 +779,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -818,7 +818,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -859,7 +859,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -912,7 +912,7 @@ class AsyncStocksClient:
         import asyncio
         import datetime
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -973,7 +973,7 @@ class AsyncStocksClient:
         import asyncio
         import datetime
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -1019,7 +1019,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -1074,7 +1074,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -1083,10 +1083,10 @@ class AsyncStocksClient:
 
         async def main() -> None:
             await client.stocks.get_historical_ohlc(
-                symbol="symbol",
-                resolution="5",
-                start=1,
-                end=1,
+                symbol="AAPL",
+                resolution="86400",
+                start=1797206400,
+                end=1797552000,
             )
 
 
@@ -1138,7 +1138,7 @@ class AsyncStocksClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -1147,9 +1147,9 @@ class AsyncStocksClient:
 
         async def main() -> None:
             await client.stocks.get_historical_ticks(
-                symbol="symbol",
-                start=1,
-                end=1,
+                symbol="AAPL",
+                start=1797206400,
+                end=1797552000,
             )
 
 

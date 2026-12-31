@@ -58,13 +58,13 @@ class CommoditiesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.commodities.get_quotes(
-            symbols="symbols",
+            symbols="GOLD,BRENT",
         )
         """
         _response = self._raw_client.get_quotes(symbols=symbols, precision=precision, request_options=request_options)
@@ -98,7 +98,7 @@ class CommoditiesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -151,7 +151,7 @@ class CommoditiesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -191,7 +191,7 @@ class CommoditiesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -217,7 +217,7 @@ class CommoditiesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -262,16 +262,16 @@ class CommoditiesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.commodities.get_historical_ohlc(
-            symbol="symbol",
-            resolution="5",
-            start=1,
-            end=1,
+            symbol="GOLD",
+            resolution="86400",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ohlc(
@@ -318,15 +318,15 @@ class CommoditiesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.commodities.get_historical_ticks(
-            symbol="symbol",
-            start=1,
-            end=1,
+            symbol="GOLD",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ticks(
@@ -380,7 +380,7 @@ class AsyncCommoditiesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -389,7 +389,7 @@ class AsyncCommoditiesClient:
 
         async def main() -> None:
             await client.commodities.get_quotes(
-                symbols="symbols",
+                symbols="GOLD,BRENT",
             )
 
 
@@ -430,7 +430,7 @@ class AsyncCommoditiesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -493,7 +493,7 @@ class AsyncCommoditiesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -541,7 +541,7 @@ class AsyncCommoditiesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -575,7 +575,7 @@ class AsyncCommoditiesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -628,7 +628,7 @@ class AsyncCommoditiesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -637,10 +637,10 @@ class AsyncCommoditiesClient:
 
         async def main() -> None:
             await client.commodities.get_historical_ohlc(
-                symbol="symbol",
-                resolution="5",
-                start=1,
-                end=1,
+                symbol="GOLD",
+                resolution="86400",
+                start=1797206400,
+                end=1797552000,
             )
 
 
@@ -692,7 +692,7 @@ class AsyncCommoditiesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -701,9 +701,9 @@ class AsyncCommoditiesClient:
 
         async def main() -> None:
             await client.commodities.get_historical_ticks(
-                symbol="symbol",
-                start=1,
-                end=1,
+                symbol="GOLD",
+                start=1797206400,
+                end=1797552000,
             )
 
 

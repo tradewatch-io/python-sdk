@@ -67,7 +67,7 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -98,7 +98,7 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -136,7 +136,7 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -177,7 +177,7 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -230,7 +230,7 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -270,7 +270,7 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -315,16 +315,16 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.crypto.get_historical_ohlc(
-            symbol="symbol",
-            resolution="5",
-            start=1,
-            end=1,
+            symbol="BTCUSD",
+            resolution="86400",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ohlc(
@@ -371,15 +371,15 @@ class CryptoClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.crypto.get_historical_ticks(
-            symbol="symbol",
-            start=1,
-            end=1,
+            symbol="BTCUSD",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ticks(
@@ -441,7 +441,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -480,7 +480,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -526,7 +526,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -577,7 +577,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -640,7 +640,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -688,7 +688,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -741,7 +741,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -750,10 +750,10 @@ class AsyncCryptoClient:
 
         async def main() -> None:
             await client.crypto.get_historical_ohlc(
-                symbol="symbol",
-                resolution="5",
-                start=1,
-                end=1,
+                symbol="BTCUSD",
+                resolution="86400",
+                start=1797206400,
+                end=1797552000,
             )
 
 
@@ -805,7 +805,7 @@ class AsyncCryptoClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -814,9 +814,9 @@ class AsyncCryptoClient:
 
         async def main() -> None:
             await client.crypto.get_historical_ticks(
-                symbol="symbol",
-                start=1,
-                end=1,
+                symbol="BTCUSD",
+                start=1797206400,
+                end=1797552000,
             )
 
 
