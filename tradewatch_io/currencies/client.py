@@ -66,7 +66,7 @@ class CurrenciesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -111,13 +111,13 @@ class CurrenciesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.currencies.get_quotes(
-            symbols="symbols",
+            symbols="EURUSD,GBPUSD",
         )
         """
         _response = self._raw_client.get_quotes(symbols=symbols, precision=precision, request_options=request_options)
@@ -151,7 +151,7 @@ class CurrenciesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -204,7 +204,7 @@ class CurrenciesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -244,7 +244,7 @@ class CurrenciesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
@@ -289,16 +289,16 @@ class CurrenciesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.currencies.get_historical_ohlc(
-            symbol="symbol",
-            resolution="5",
-            start=1,
-            end=1,
+            symbol="EURUSD",
+            resolution="86400",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ohlc(
@@ -345,15 +345,15 @@ class CurrenciesClient:
 
         Examples
         --------
-        from tradewatch import TradewatchApi
+        from tradewatch_io import TradewatchApi
 
         client = TradewatchApi(
             api_key="YOUR_API_KEY",
         )
         client.currencies.get_historical_ticks(
-            symbol="symbol",
-            start=1,
-            end=1,
+            symbol="EURUSD",
+            start=1797206400,
+            end=1797552000,
         )
         """
         _response = self._raw_client.get_historical_ticks(
@@ -415,7 +415,7 @@ class AsyncCurrenciesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -468,7 +468,7 @@ class AsyncCurrenciesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -477,7 +477,7 @@ class AsyncCurrenciesClient:
 
         async def main() -> None:
             await client.currencies.get_quotes(
-                symbols="symbols",
+                symbols="EURUSD,GBPUSD",
             )
 
 
@@ -518,7 +518,7 @@ class AsyncCurrenciesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -581,7 +581,7 @@ class AsyncCurrenciesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -629,7 +629,7 @@ class AsyncCurrenciesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -682,7 +682,7 @@ class AsyncCurrenciesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -691,10 +691,10 @@ class AsyncCurrenciesClient:
 
         async def main() -> None:
             await client.currencies.get_historical_ohlc(
-                symbol="symbol",
-                resolution="5",
-                start=1,
-                end=1,
+                symbol="EURUSD",
+                resolution="86400",
+                start=1797206400,
+                end=1797552000,
             )
 
 
@@ -746,7 +746,7 @@ class AsyncCurrenciesClient:
         --------
         import asyncio
 
-        from tradewatch import AsyncTradewatchApi
+        from tradewatch_io import AsyncTradewatchApi
 
         client = AsyncTradewatchApi(
             api_key="YOUR_API_KEY",
@@ -755,9 +755,9 @@ class AsyncCurrenciesClient:
 
         async def main() -> None:
             await client.currencies.get_historical_ticks(
-                symbol="symbol",
-                start=1,
-                end=1,
+                symbol="EURUSD",
+                start=1797206400,
+                end=1797552000,
             )
 
 

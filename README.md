@@ -38,7 +38,7 @@ Want to test endpoints without writing code first? Use the [TradeWatch Interacti
 ## Code examples
 
 ```python
-from tradewatch import TradewatchApi
+from tradewatch_io import TradewatchApi
 
 client = TradewatchApi(
     api_key="YOUR_API_KEY",
@@ -49,7 +49,7 @@ client.account.get_usage()
 ```python
 import asyncio
 
-from tradewatch import AsyncTradewatchApi
+from tradewatch_io import AsyncTradewatchApi
 
 client = AsyncTradewatchApi(
     api_key="YOUR_API_KEY",
@@ -64,14 +64,28 @@ asyncio.run(main())
 ```
 
 ```python
-from tradewatch import TradewatchApi
+from tradewatch_io import TradewatchApi
 
 client = TradewatchApi(
     api_key="YOUR_API_KEY",
 )
 client.commodities.get_quotes(
-    symbols="symbols",
+    symbols="GOLD,BRENT",
 )
+```
+
+### Daily candles
+
+The dates below use Unix seconds and exclude the end timestamp.
+
+```python
+import os
+from tradewatch_io import TradewatchApi
+
+client = TradewatchApi(api_key=os.environ["TRADEWATCH_API_KEY"])
+print(client.commodities.get_historical_ohlc(
+    symbol="GOLD", resolution="86400", start=1797206400, end=1797552000,
+))
 ```
 
 ## Available Methods

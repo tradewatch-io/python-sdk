@@ -54,7 +54,7 @@ class TradewatchApi:
 
     Examples
     --------
-    from tradewatch import TradewatchApi
+    from tradewatch_io import TradewatchApi
 
     client = TradewatchApi(
         api_key="YOUR_API_KEY",
@@ -180,7 +180,7 @@ class AsyncTradewatchApi:
 
     Examples
     --------
-    from tradewatch import AsyncTradewatchApi
+    from tradewatch_io import AsyncTradewatchApi
 
     client = AsyncTradewatchApi(
         api_key="YOUR_API_KEY",
