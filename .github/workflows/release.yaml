@@ -20,7 +20,7 @@ permissions:
 jobs:
   release-please:
     if: ${{ github.ref_name == 'main' }}
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-latest
     outputs:
       release_created: ${{ steps.release.outputs.release_created }}
       tag_name: ${{ steps.release.outputs.tag_name }}
@@ -34,7 +34,7 @@ jobs:
   publish-pypi:
     if: ${{ github.ref_name == 'main' && (needs.release-please.outputs.release_created == 'true' || (github.event_name == 'workflow_dispatch' && github.event.inputs.publish_on_demand == 'true')) }}
     needs: release-please
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-latest
     environment: pypi
     steps:
       - name: Checkout
