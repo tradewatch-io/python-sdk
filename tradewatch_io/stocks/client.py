@@ -530,8 +530,8 @@ class StocksClient:
         )
         client.stocks.get_historical_ticks(
             symbol="AAPL",
-            start=1797206400,
-            end=1797552000,
+            start=1797345000,
+            end=1797345060,
         )
         """
         _response = self._raw_client.get_historical_ticks(
@@ -1148,8 +1148,8 @@ class AsyncStocksClient:
         async def main() -> None:
             await client.stocks.get_historical_ticks(
                 symbol="AAPL",
-                start=1797206400,
-                end=1797552000,
+                start=1797345000,
+                end=1797345060,
             )
 
 
