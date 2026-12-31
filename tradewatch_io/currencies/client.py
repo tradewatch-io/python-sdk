@@ -352,8 +352,8 @@ class CurrenciesClient:
         )
         client.currencies.get_historical_ticks(
             symbol="EURUSD",
-            start=1797206400,
-            end=1797552000,
+            start=1797345000,
+            end=1797345060,
         )
         """
         _response = self._raw_client.get_historical_ticks(
@@ -756,8 +756,8 @@ class AsyncCurrenciesClient:
         async def main() -> None:
             await client.currencies.get_historical_ticks(
                 symbol="EURUSD",
-                start=1797206400,
-                end=1797552000,
+                start=1797345000,
+                end=1797345060,
             )
 
 
